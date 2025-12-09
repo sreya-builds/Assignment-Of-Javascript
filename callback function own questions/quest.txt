@@ -1,0 +1,34 @@
+1) Ek function banao showMessage(msg, cb) 
+jo 1 second baad msg print kare aur cb() call kare.
+2) Ek function add(a, b, cb) banao jo cb(a+b) return kare.
+3)Ek function displayAfterDelay(text, cb) banao jo
+2 second baad text print kare aur cb() call kare.
+4)Ek function notifyUser(user, cb) banao jo
+1.5 second baad "Hello, " + user print kare aur cb() call kare.
+5)Ek function multiply(a, b, cb) banao jo
+cb(a * b) return kare.
+6)Ek function subtract(a, b, cb) banao jo
+cb(a - b) return kare.
+7)Ek function checkNumber(num, cb) 
+banao jo cb("even") ya cb("odd") kare
+8)Ek function checkPositive(num, cb) banao
+0 se bada ho → cb("positive")
+0 se chhota ho → cb("negative")
+0 ho → cb("zero")
+9)Ek function checkAge(age, cb) banao
+age < 18 → cb("minor")
+age >= 18 → cb("adult")
+10)Ek function processArray(arr, cb) banao jo array ke
+ har element ke liye cb(element) chalaye
+11)Ek function printNames(names, cb) banao
+Jo names array ke har element ke liye cb(name) call kare.
+12)Ek function applyDiscount(prices, cb) banao
+ Jo har price ke liye cb(price) call kare.
+13)Ek function getUser(id, cb) banao jo 2 sec baad 
+  cb({id, username:"coder"}) return kare.
+14)Ek function getProduct(id, cb) banao
+   Jo 1.5 sec baad return kare:
+   cb({ id, name: "Laptop", price: 55000 });
+15)Ek function getCity(code, cb) banao
+  Jo 1 sec baad return kare:
+  cb({ code, city: "Mumbai", country: "India" });
